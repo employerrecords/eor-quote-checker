@@ -1,0 +1,10 @@
+{
+  "provider": "Example EOR (fictional)",
+  "country": "Germany",
+  "annual_salary_usd": 70000,
+  "monthly_fee_usd": 550,
+  "deposit_months": 2,
+  "fx_markup_percent": 2,
+  "setup_fee_usd": 0,
+  "notice_days": 90
+}
